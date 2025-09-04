@@ -1,0 +1,10 @@
+.hero {
+    background-image: url("asset/image/project/image.png");
+    background-size: cover;
+    padding-top: 30%;
+    padding-bottom: 30%;
+    color: rgb(255, 255, 255);
+}
+.project {
+    background-color: rgb(87, 18, 18);
+}
